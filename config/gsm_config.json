@@ -1,0 +1,25 @@
+{
+  "port": null,
+  "baudrate": 9600,
+  "timeout": 1,
+  "auto_detect": true,
+  "common_ports": [
+    "/dev/ttyUSB0",
+    "/dev/ttyUSB1",
+    "/dev/ttyACM0",
+    "/dev/ttyACM1"
+  ],
+  "at_commands": {
+    "test": "AT",
+    "text_mode": "AT+CMGF=1",
+    "sms_notification": "AT+CNMI=2,2,0,0,0",
+    "signal_strength": "AT+CSQ",
+    "list_sms": "AT+CMGL=\"ALL\"",
+    "read_sms": "AT+CMGR={index}",
+    "delete_sms": "AT+CMGD={index}"
+  },
+  "retry_attempts": 3,
+  "retry_delay": 2
+}
+
+

@@ -1,0 +1,25 @@
+# Dependencias Python para el backend de S.A.N.D.R.A.
+
+# Framework web y WebSocket
+Flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.6
+python-socketio==5.10.0
+eventlet==0.33.3
+
+# Comunicación serial con módulo GSM
+pyserial==3.5
+
+# Base de datos (SQLite viene incluido, pero podemos usar SQLAlchemy si se necesita)
+# sqlalchemy==2.0.23
+
+# Utilidades
+python-dotenv==1.0.0
+
+# Autenticación JWT
+PyJWT==2.8.0
+
+# Logging y monitoreo
+# (logging viene incluido en Python estándar)
+
+
